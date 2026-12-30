@@ -1,7 +1,9 @@
+import {assetUrl} from "../utils/assets.js";
+
 export const site = {
   brand: {
     name: 'Etrain',
-    logo: '/img/logo.png',
+    logo: assetUrl('img/logo.png'),
   },
   nav: [
     { label: 'Home', to: '/' },
