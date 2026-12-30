@@ -1,0 +1,27 @@
+<script setup>
+import { RouterLink } from 'vue-router'
+</script>
+
+<template>
+  <section class="banner_part">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 col-xl-6">
+          <div class="banner_text">
+            <div class="banner_text_iner">
+              <h5>Every child yearns to learn</h5>
+              <h1>Making Your Childs World Better</h1>
+              <p>
+                Replenish seasons may male hath fruit beast were seas saw you arrie said man
+                beast whales his void unto last session for bite. Set have great you'll male
+                grass yielding yielding man
+              </p>
+              <RouterLink to="/courses" class="btn_1">View Course </RouterLink>
+              <RouterLink to="/contact" class="btn_2">Get Started </RouterLink>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</template>
