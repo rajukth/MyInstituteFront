@@ -56,18 +56,9 @@ onBeforeUnmount(() => {
       <div class="row align-items-center">
         <div class="col-lg-12">
           <nav class="navbar navbar-expand-lg navbar-light">
-            <RouterLink v-if="isHome" class="navbar-brand" to="/">
+            <RouterLink class="navbar-brand" to="/">
               <img :src="settings.brand.logo" :alt="settings.brand.name" />
             </RouterLink>
-            <template v-else>
-              <RouterLink class="navbar-brand logo_1" to="/">
-                <img src="/img/single_page_logo.png" :alt="settings.brand.name" />
-              </RouterLink>
-              <RouterLink class="navbar-brand logo_2" to="/">
-                <img :src="settings.brand.logo" :alt="settings.brand.name" />
-              </RouterLink>
-            </template>
-
             <button
               class="navbar-toggler"
               type="button"
