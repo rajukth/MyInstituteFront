@@ -12,6 +12,14 @@ dist
 dist-ssr
 *.local
 
+# Tool caches / test output
+.vite
+.cache
+coverage
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+
 # Local environment files (keep .env.example committed)
 .env
 .env.*
@@ -22,6 +30,8 @@ dist-ssr
 !.vscode/extensions.json
 .idea
 .DS_Store
+Thumbs.db
+Desktop.ini
 *.suo
 *.ntvs*
 *.njsproj
