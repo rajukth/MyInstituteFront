@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assets.js'
+
 export const testimonials = [
   {
     id: 1,
@@ -5,7 +7,7 @@ export const testimonials = [
       'Behold place was a multiply creeping creature his domin to thiren open void hath herb divided divide creepeth living shall i call beginning third sea itself set',
     studentName: 'Michel Hashale',
     role: 'Sr. Web designer',
-    image: '/img/testimonial_img_1.png',
+    image: assetUrl('img/testimonial_img_1.png'),
     rating: 5,
   },
   {
@@ -14,7 +16,7 @@ export const testimonials = [
       'Behold place was a multiply creeping creature his domin to thiren open void hath herb divided divide creepeth living shall i call beginning third sea itself set',
     studentName: 'Michel Hashale',
     role: 'Sr. Web designer',
-    image: '/img/testimonial_img_2.png',
+    image: assetUrl('img/testimonial_img_2.png'),
     rating: 5,
   },
   {
@@ -23,7 +25,7 @@ export const testimonials = [
       'Behold place was a multiply creeping creature his domin to thiren open void hath herb divided divide creepeth living shall i call beginning third sea itself set',
     studentName: 'Michel Hashale',
     role: 'Sr. Web designer',
-    image: '/img/testimonial_img_3.png',
+    image: assetUrl('img/testimonial_img_3.png'),
     rating: 5,
   },
   {
@@ -32,7 +34,7 @@ export const testimonials = [
       'Behold place was a multiply creeping creature his domin to thiren open void hath herb divided divide creepeth living shall i call beginning third sea itself set',
     studentName: 'Michel Hashale',
     role: 'Sr. Web designer',
-    image: '/img/testimonial_img_1.png',
+    image: assetUrl('img/testimonial_img_1.png'),
     rating: 5,
   },
   {
@@ -41,7 +43,7 @@ export const testimonials = [
       'Behold place was a multiply creeping creature his domin to thiren open void hath herb divided divide creepeth living shall i call beginning third sea itself set',
     studentName: 'Michel Hashale',
     role: 'Sr. Web designer',
-    image: '/img/testimonial_img_2.png',
+    image: assetUrl('img/testimonial_img_2.png'),
     rating: 5,
   },
   {
@@ -50,7 +52,7 @@ export const testimonials = [
       'Behold place was a multiply creeping creature his domin to thiren open void hath herb divided divide creepeth living shall i call beginning third sea itself set',
     studentName: 'Michel Hashale',
     role: 'Sr. Web designer',
-    image: '/img/testimonial_img_3.png',
+    image: assetUrl('img/testimonial_img_3.png'),
     rating: 5,
   },
 ]

@@ -1,5 +1,6 @@
 <script setup>
 import { RouterLink } from 'vue-router'
+import { assetUrl } from '../../utils/assets.js'
 
 defineProps({
   previous: { type: Object, default: null },
@@ -15,7 +16,7 @@ defineProps({
       >
         <div class="thumb">
           <RouterLink v-if="previous" :to="`/blog/${previous.slug}`">
-            <img class="img-fluid" src="/img/post/preview.png" alt="" />
+            <img class="img-fluid" :src="assetUrl('img/post/preview.png')" alt="" />
           </RouterLink>
         </div>
         <div class="arrow">
@@ -49,7 +50,7 @@ defineProps({
         </div>
         <div class="thumb">
           <RouterLink v-if="next" :to="`/blog/${next.slug}`">
-            <img class="img-fluid" src="/img/post/next.png" alt="" />
+            <img class="img-fluid" :src="assetUrl('img/post/next.png')" alt="" />
           </RouterLink>
         </div>
       </div>

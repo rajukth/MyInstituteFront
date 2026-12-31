@@ -1,3 +1,7 @@
+<script setup>
+import { assetUrl } from '../../utils/assets.js'
+</script>
+
 <template>
   <div class="review-top row pt-40">
     <div class="col-lg-12">
@@ -15,7 +19,7 @@
         <div class="rating">
           <a v-for="star in 5" :key="star" href="#" @click.prevent>
             <img
-              :src="star <= 4 ? '/img/icon/color_star.svg' : '/img/icon/star.svg'"
+              :src="star <= 4 ? assetUrl('img/icon/color_star.svg') : assetUrl('img/icon/star.svg')"
               alt=""
             />
           </a>

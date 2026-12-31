@@ -1,3 +1,4 @@
+import { assetUrl } from '../../utils/assets.js'
 import http from '../http'
 import { USE_MOCK } from '../../config/env'
 import { mockResolve, notFound, mockReject } from '../mockAdapter'
@@ -60,7 +61,7 @@ export async function getBlogSidebar() {
         slug: post.slug,
         title: post.title,
         // Sidebar thumbnails are the small 80x80 template assets, not post covers.
-        image: `/img/post/post_${index + 1}.png`,
+        image: assetUrl(`img/post/post_${index + 1}.png`),
         date: post.date,
       }))
     return mockResolve({ ...blogSidebar, recentPosts })
@@ -79,7 +80,7 @@ export async function submitComment(slug, payload) {
     const comment = {
       id: Date.now(),
       name: payload.name.trim(),
-      avatar: '/img/comment/comment_1.png',
+      avatar: assetUrl('img/comment/comment_1.png'),
       date: new Date().toLocaleString(),
       text: payload.message.trim(),
     }

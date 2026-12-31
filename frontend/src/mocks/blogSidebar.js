@@ -1,3 +1,4 @@
+import { assetUrl } from '../utils/assets.js'
 import { blogs } from './blogs'
 
 export const blogSidebar = {
@@ -13,17 +14,17 @@ export const blogSidebar = {
     id: post.id,
     slug: post.slug,
     title: post.title,
-    image: `/img/post/post_${index + 1}.png`,
+    image: assetUrl(`img/post/post_${index + 1}.png`),
     date: post.date,
   })),
   tags: ['Technology', 'Travel', 'Education', 'Design', 'Career', 'Learning', 'UX'],
   instagramImages: [
-    '/img/post/post_5.png',
-    '/img/post/post_6.png',
-    '/img/post/post_7.png',
-    '/img/post/post_8.png',
-    '/img/post/post_9.png',
-    '/img/post/post_10.png',
+    assetUrl('img/post/post_5.png'),
+    assetUrl('img/post/post_6.png'),
+    assetUrl('img/post/post_7.png'),
+    assetUrl('img/post/post_8.png'),
+    assetUrl('img/post/post_9.png'),
+    assetUrl('img/post/post_10.png'),
   ],
 }
 

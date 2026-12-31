@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assets.js'
+
 export const learningSections = {
   home: {
     eyebrow: 'About us',
@@ -14,7 +16,7 @@ export const learningSections = {
         text: 'Fly female them whales fly them day deep given night.',
       },
     ],
-    image: '/img/learning_img.png',
+    image: assetUrl('img/learning_img.png'),
     imageAlt: 'Learning with love and laughter',
     ctaLabel: 'Read More',
     ctaTo: '/about',
@@ -34,7 +36,7 @@ export const learningSections = {
         text: 'Fly female them whales fly them day deep given night.',
       },
     ],
-    image: '/img/learning_img.png',
+    image: assetUrl('img/learning_img.png'),
     imageAlt: 'Learning with love and laughter',
     ctaLabel: 'Read More',
     ctaTo: '/courses',
@@ -56,7 +58,7 @@ export const learningSections = {
         text: 'There earth face earth behold she star so made void two given and also our',
       },
     ],
-    image: '/img/advance_feature_img.png',
+    image: assetUrl('img/advance_feature_img.png'),
     imageAlt: 'Advance educator learning system',
     reverse: true,
     isAdvance: true,

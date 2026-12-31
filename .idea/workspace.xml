@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b39199f5-a122-4e7f-9fe7-b979512b39b2" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/etrain-master.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Etrain_Education_DOC/css/font-awesome.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Etrain_Education_DOC/css/main.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Etrain_Education_DOC/css/normalize.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Etrain_Education_DOC/fonts/FontAwesome.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Etrain_Education_DOC/fonts/fontawesome-webfont.eot" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Etrain_Education_DOC/fonts/fontawesome-webfont.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Etrain_Education_DOC/fonts/fontawesome-webfont.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Etrain_Education_DOC/fonts/fontawesome-webfont.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Etrain_Education_DOC/img/logo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Etrain_Education_DOC/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Etrain_Education_DOC/js/custom.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Etrain_Education_DOC/js/jquery-1.11.0.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Etrain_Education_DOC/js/jquery.nav.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/about.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/blog.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/contact.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/contact_process.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cource.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/course-details.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/animate.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/aos.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/bootstrap.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/flaticon.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/font-awesome.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/magnific-popup.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/nice-select.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/owl.carousel.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/slick.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/style.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/swiper.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/themify-icons.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/elements.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/Flaticon.eot" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/Flaticon.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/Flaticon.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/Flaticon.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/FontAwesome.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/fontawesome-webfont.eot" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/fontawesome-webfont.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/fontawesome-webfont.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/fontawesome-webfont.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/fontawesome-webfont.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/themify.eot" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/themify.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/themify.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fonts/themify.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/api/services/blogs.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/api/services/blogs.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/blog/PostNavigation.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/blog/PostNavigation.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/common/RatingStars.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/common/RatingStars.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/contact/MapEmbed.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/contact/MapEmbed.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/courses/ReviewSummary.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/courses/ReviewSummary.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/elements/ElementAlign.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/elements/ElementAlign.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/mocks/blogSidebar.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/mocks/blogSidebar.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/mocks/blogs.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/mocks/blogs.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/mocks/courses.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/mocks/courses.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/mocks/elements.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/mocks/elements.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/mocks/learningSections.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/mocks/learningSections.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/mocks/testimonials.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/mocks/testimonials.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/about_overlay.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/advance_feature_bg.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/advance_feature_img.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/animate_icon/icon_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/animate_icon/icon_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/animate_icon/icon_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/animate_icon/icon_4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/animate_icon/icon_5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/animate_icon/icon_7.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/animate_icon/icon_8.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/animate_icon/icon_9.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/author/author_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/author/author_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/author/author_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/banner_bg.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/banner_img.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/blog/author.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/blog/blog_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/blog/blog_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/blog/blog_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/blog/blog_4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/blog/learn_about_bg.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/blog/single_blog_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/blog/single_blog_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/blog/single_blog_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/blog/single_blog_4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/blog/single_blog_5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/blog/slide_thumb_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/breadcrumb.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/client/client_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/client/client_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/comment/comment_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/comment/comment_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/comment/comment_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/cource/cource_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/cource/cource_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/cource/cource_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/a.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/a2.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/d.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/disabled-check.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/disabled-radio.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/f1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/f2.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/f3.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/f4.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/f5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/f6.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/f7.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/f8.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/g1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/g2.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/g3.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/g4.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/g5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/g6.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/g7.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/g8.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/primary-check.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/primary-radio.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/success-check.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/elements/success-radio.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/favicon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/gallery/gallery_item.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/gallery/gallery_item_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/gallery/gallery_item_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/gallery/gallery_item_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/gallery/gallery_item_4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/gallery/gallery_item_5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/gallery/gallery_item_6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/gallery/gallery_item_7.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/gallery/gallery_item_71.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/gallery/gallery_item_8.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/gallery/service_bg_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/icon/color_star.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/icon/left.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/icon/play.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/icon/quate.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/icon/right.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/icon/star.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/insta/instagram_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/insta/instagram_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/insta/instagram_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/insta/instagram_4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/insta/instagram_5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/insta/instagram_6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/learning_img.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/learning_img_bg.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/logo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/logo1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/logo2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/post/next.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/post/post_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/post/post_10.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/post/post_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/post/post_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/post/post_4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/post/post_5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/post/post_6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/post/post_7.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/post/post_8.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/post/post_9.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/post/preview.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/quote.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/service_bg_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/single_cource.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/single_page_logo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/single_project.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/special_cource_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/special_cource_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/special_cource_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/team/team_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/team/team_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/team/team_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/team/team_4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/testimonial_img_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/testimonial_img_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/testimonial_img_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/aos.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/bootstrap.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/contact.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/custom.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/gmaps.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/jquery-1.12.1.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/jquery-3.3.1.slim.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/jquery.ajaxchimp.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/jquery.counterup.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/jquery.easing.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/jquery.form.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/jquery.magnific-popup.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/jquery.nice-select.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/jquery.validate.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/mail-script.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/masonry.pkgd.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/masonry.pkgd.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/owl.carousel.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/particles.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/popper.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/slick.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/swiper.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/swiper_custom.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/waypoints.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_about.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_banner.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_blog.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_blog_part.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_breadcrumb.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_button.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_common.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_contact.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_copyright_part.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_cource_details.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_elements.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_extends.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_feature_part.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_footer.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_gallery_part.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_learning.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_member_counter.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_menu.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_mixins.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_portfolio.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_project_details.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_review.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_single_blog.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_social_connect_part.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_special_cource.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_team.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_testimonial_part.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/_variables.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sass/style.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/single-blog.html" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;rajukth&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/rajukth/MyInstituteFront.git&quot;,
+    &quot;accountId&quot;: &quot;4e204a80-2866-4fd3-bdbd-8fc2aeb07157&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3OBHrwGefoTqwVGEYAeJvomEu13" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "javascript.preferred.runtime.type.id": "node",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.general",
+    "ts.external.directory.path": "C:\\Users\\dilli\\AppData\\Local\\Programs\\WebStorm\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-WS-253.29346.242" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b39199f5-a122-4e7f-9fe7-b979512b39b2" name="Changes" comment="" />
+      <created>1798610243508</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798610243508</updated>
+      <workItem from="1798610245484" duration="10628000" />
+      <workItem from="1798692209986" duration="1428000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

@@ -1,5 +1,6 @@
 <script setup>
 import { computed } from 'vue'
+import { assetUrl } from '../../utils/assets.js'
 
 const props = defineProps({
   rating: { type: Number, default: 0 },
@@ -18,7 +19,7 @@ const label = computed(() =>
   <div v-if="bare" class="rating">
     <a v-for="star in 5" :key="star" href="#" @click.prevent>
       <img
-        :src="star <= filled ? '/img/icon/color_star.svg' : '/img/icon/star.svg'"
+        :src="star <= filled ? assetUrl('img/icon/color_star.svg') : assetUrl('img/icon/star.svg')"
         alt=""
       />
     </a>
@@ -27,7 +28,7 @@ const label = computed(() =>
     <div class="rating">
       <a v-for="star in 5" :key="star" href="#" @click.prevent>
         <img
-          :src="star <= filled ? '/img/icon/color_star.svg' : '/img/icon/star.svg'"
+          :src="star <= filled ? assetUrl('img/icon/color_star.svg') : assetUrl('img/icon/star.svg')"
           alt=""
         />
       </a>

@@ -15,7 +15,7 @@ const status = ref('idle')
 const apiKey = (import.meta.env.VITE_GOOGLE_MAPS_API_KEY || '').trim()
 
 // Keyless Google Maps embed used when no JavaScript API key is configured.
-const embedUrl = `https://www.google.com/maps?q=${MAP_CENTER.lat},${MAP_CENTER.lng}&z=${MAP_ZOOM}&hl=en&output=embed"`
+const embedUrl = `https://www.google.com/maps?q=${MAP_CENTER.lat},${MAP_CENTER.lng}&z=${MAP_ZOOM}&hl=en&output=embed`
 const showMap = computed(() => Boolean(apiKey) && status.value !== 'failed')
 
 let loadPromise = null

@@ -24,10 +24,10 @@ Copy `.env.example` to `.env` if you want to override defaults:
 
 ### Contact page map
 
-The map is centred on `-31.197, 150.744` (zoom 9).
+The map is centred on `26.6567, 88.0007` (zoom 20).
 
 - **No key (default):** the Contact page embeds a keyless Google Maps iframe (`output=embed`).
-- **With `VITE_GOOGLE_MAPS_API_KEY`:** the page loads the Maps JavaScript API and renders the map with the template's grayscale style.
+- **With `VITE_GOOGLE_MAPS_API_KEY`:** the page loads the Maps JavaScript API and renders the map with the configured muted map style.
   1. In Google Cloud Console enable **Maps JavaScript API** and create an API key. Restrict it to your site's HTTP referrers (for example `http://localhost:5173/*`, `http://localhost:4173/*`, and your production domain).
   2. Put the key in `frontend/.env` as `VITE_GOOGLE_MAPS_API_KEY=...`.
   3. Restart the dev server, or rebuild for production.

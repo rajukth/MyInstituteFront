@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assets.js'
+
 export const elementsShowcase = {
   heading: 'Elements',
   sampleParagraphs: [
@@ -27,21 +29,21 @@ export const elementsShowcase = {
   ],
   progressTable: Array.from({ length: 8 }, (_, index) => ({
     serial: String(index + 1).padStart(2, '0'),
-    flag: `/img/elements/f${index + 1}.jpg`,
+    flag: assetUrl(`img/elements/f${index + 1}.jpg`),
     country: 'Canada',
     visits: 645032,
     percent: [80, 30, 55, 60, 40, 70, 30, 60][index],
     color: index + 1,
   })),
   gallery: [
-    { image: '/img/elements/g1.jpg', columnClass: 'col-md-4' },
-    { image: '/img/elements/g2.jpg', columnClass: 'col-md-4' },
-    { image: '/img/elements/g3.jpg', columnClass: 'col-md-4' },
-    { image: '/img/elements/g4.jpg', columnClass: 'col-md-6' },
-    { image: '/img/elements/g5.jpg', columnClass: 'col-md-6' },
-    { image: '/img/elements/g6.jpg', columnClass: 'col-md-4' },
-    { image: '/img/elements/g7.jpg', columnClass: 'col-md-4' },
-    { image: '/img/elements/g8.jpg', columnClass: 'col-md-4' },
+    { image: assetUrl('img/elements/g1.jpg'), columnClass: 'col-md-4' },
+    { image: assetUrl('img/elements/g2.jpg'), columnClass: 'col-md-4' },
+    { image: assetUrl('img/elements/g3.jpg'), columnClass: 'col-md-4' },
+    { image: assetUrl('img/elements/g4.jpg'), columnClass: 'col-md-6' },
+    { image: assetUrl('img/elements/g5.jpg'), columnClass: 'col-md-6' },
+    { image: assetUrl('img/elements/g6.jpg'), columnClass: 'col-md-4' },
+    { image: assetUrl('img/elements/g7.jpg'), columnClass: 'col-md-4' },
+    { image: assetUrl('img/elements/g8.jpg'), columnClass: 'col-md-4' },
   ],
   typographyHeadings: [
     'This is header 01',
