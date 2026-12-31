@@ -14,10 +14,7 @@ defineProps({
       <div class="row">
         <div class="col-sm-6 col-xl-3 align-self-center">
           <div class="single_feature_text">
-            <h2>
-              Awesome <br />
-              Feature
-            </h2>
+            <h2>{{ section.title || 'Why Choose Us' }}</h2>
             <p>{{ section.text }}</p>
             <RouterLink :to="section.ctaTo || '/about'" class="btn_1">
               {{ section.ctaLabel || 'Read More' }}
@@ -50,3 +47,11 @@ defineProps({
     </div>
   </section>
 </template>
+
+<style scoped>
+@media (min-width: 1200px) {
+  .single_feature_text h2 {
+    font-size: 34px;
+  }
+}
+</style>

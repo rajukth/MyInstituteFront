@@ -1,8 +1,9 @@
-import {assetUrl} from "../utils/assets.js";
+import { institute } from '../config/institute.js'
+import { assetUrl } from '../utils/assets.js'
 
 export const site = {
   brand: {
-    name: 'Etrain',
+    name: institute.name,
     logo: assetUrl('img/logo.png'),
   },
   nav: [
@@ -13,7 +14,7 @@ export const site = {
     {
       label: 'Pages',
       children: [
-        { label: 'Single blog', to: '/blog/space-the-final-frontier' },
+        { label: 'Single blog', to: '/blog/why-learning-web-development-is-a-smart-career-choice' },
         { label: 'Elements', to: '/elements' },
       ],
     },
@@ -22,13 +23,9 @@ export const site = {
   ctaLabel: 'Get a Quote',
   ctaTo: '/contact',
   footer: {
-    description: [
-      'But when shot real her. Chamber her one visite removal six sending himself boys scot exquisite existend an',
-      'But when shot real her hamber her',
-    ],
+    description: [institute.tagline, institute.description],
     newsletterTitle: 'Newsletter',
-    newsletterText:
-      'Stay updated with our latest trends Seed heaven so said place winged over given forth fruit.',
+    newsletterText: 'Subscribe for course updates, learning tips, and institute news.',
     socials: [
       { icon: 'ti-facebook', href: '#', label: 'Facebook' },
       { icon: 'ti-twitter-alt', href: '#', label: 'Twitter' },
@@ -36,26 +33,26 @@ export const site = {
       { icon: 'ti-skype', href: '#', label: 'Skype' },
     ],
     contact: [
-      { label: 'Address', value: 'Hath of it fly signs bear be one blessed after' },
-      { label: 'Phone', value: '+2 36 265 (8060)' },
-      { label: 'Email', value: 'info@colorlib.com' },
+      { label: 'Address', value: institute.contact.address },
+      { label: 'Phone', value: institute.contact.phone },
+      { label: 'Email', value: institute.contact.email },
     ],
-    copyright: `Copyright © ${new Date().getFullYear()} All rights reserved`,
+    copyright: `Copyright © ${new Date().getFullYear()} ${institute.name}. All rights reserved`,
   },
   contactInfo: [
     {
       icon: 'ti-home',
-      title: 'Buttonwood, California.',
-      text: 'Rosemead, CA 91770',
+      title: institute.contact.address,
+      text: 'Visit our institute',
     },
     {
       icon: 'ti-tablet',
-      title: '00 (440) 9865 562',
-      text: 'Mon to Fri 9am to 6pm',
+      title: institute.contact.phone,
+      text: 'Call us for course details',
     },
     {
       icon: 'ti-email',
-      title: 'support@colorlib.com',
+      title: institute.contact.email,
       text: 'Send us your query anytime!',
     },
   ],

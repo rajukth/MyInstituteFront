@@ -4,55 +4,37 @@ export const testimonials = [
   {
     id: 1,
     quote:
-      'Behold place was a multiply creeping creature his domin to thiren open void hath herb divided divide creepeth living shall i call beginning third sea itself set',
-    studentName: 'Michel Hashale',
-    role: 'Sr. Web designer',
+      'The classes are practical and easy to follow. I learned to build real websites and gained confidence in my skills.',
+    studentName: 'Aarav Sharma',
+    role: 'Web Development Student',
     image: assetUrl('img/testimonial_img_1.png'),
     rating: 5,
   },
   {
     id: 2,
     quote:
-      'Behold place was a multiply creeping creature his domin to thiren open void hath herb divided divide creepeth living shall i call beginning third sea itself set',
-    studentName: 'Michel Hashale',
-    role: 'Sr. Web designer',
+      'Every lesson is explained step by step, and the projects helped me build a strong portfolio.',
+    studentName: 'Bikash Thapa',
+    role: 'Graphic Design Student',
     image: assetUrl('img/testimonial_img_2.png'),
     rating: 5,
   },
   {
     id: 3,
     quote:
-      'Behold place was a multiply creeping creature his domin to thiren open void hath herb divided divide creepeth living shall i call beginning third sea itself set',
-    studentName: 'Michel Hashale',
-    role: 'Sr. Web designer',
+      'I started with almost no computer knowledge. Now I can use office applications and create my own documents and presentations with confidence.',
+    studentName: 'Priya Rai',
+    role: 'Computer Basics Student',
     image: assetUrl('img/testimonial_img_3.png'),
     rating: 5,
   },
   {
     id: 4,
     quote:
-      'Behold place was a multiply creeping creature his domin to thiren open void hath herb divided divide creepeth living shall i call beginning third sea itself set',
-    studentName: 'Michel Hashale',
-    role: 'Sr. Web designer',
+      'The design classes gave me a clear understanding of layout, colour, and user experience. I enjoy creating websites now.',
+    studentName: 'Rohan Shrestha',
+    role: 'Web Design Student',
     image: assetUrl('img/testimonial_img_1.png'),
-    rating: 5,
-  },
-  {
-    id: 5,
-    quote:
-      'Behold place was a multiply creeping creature his domin to thiren open void hath herb divided divide creepeth living shall i call beginning third sea itself set',
-    studentName: 'Michel Hashale',
-    role: 'Sr. Web designer',
-    image: assetUrl('img/testimonial_img_2.png'),
-    rating: 5,
-  },
-  {
-    id: 6,
-    quote:
-      'Behold place was a multiply creeping creature his domin to thiren open void hath herb divided divide creepeth living shall i call beginning third sea itself set',
-    studentName: 'Michel Hashale',
-    role: 'Sr. Web designer',
-    image: assetUrl('img/testimonial_img_3.png'),
     rating: 5,
   },
 ]

@@ -12,7 +12,7 @@ defineProps({
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-xl-5">
-          <SectionTitle eyebrow="Our Blog" title="Students Blog" />
+          <SectionTitle eyebrow="Our Blog" title="Latest Articles" />
         </div>
       </div>
       <div class="row">

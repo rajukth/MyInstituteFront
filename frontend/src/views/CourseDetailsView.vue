@@ -8,6 +8,7 @@ import LoadingState from '../components/common/LoadingState.vue'
 import ErrorState from '../components/common/ErrorState.vue'
 import NotFoundState from '../components/common/NotFoundState.vue'
 import { useCoursesStore } from '../stores/courses'
+import { formatPageTitle } from '../config/institute.js'
 
 const route = useRoute()
 const coursesStore = useCoursesStore()
@@ -21,12 +22,12 @@ async function load() {
   try {
     const course = await coursesStore.fetchCourse(slug)
     if (!isCurrentRoute()) return
-    document.title = `${course.title} | Etrain`
+    document.title = formatPageTitle(course.title)
   } catch (error) {
     if (!isCurrentRoute()) return
     if (error?.status === 404) {
       notFound.value = true
-      document.title = 'Course Not Found | Etrain'
+      document.title = formatPageTitle('Course Not Found')
     }
   }
 }

@@ -1,4 +1,5 @@
 import { createRouter, createWebHashHistory } from 'vue-router'
+import { formatPageTitle } from '../config/institute.js'
 
 const routes = [
   {
@@ -67,8 +68,7 @@ const router = createRouter({
 })
 
 router.afterEach((to) => {
-  const baseTitle = 'Etrain'
-  document.title = to.meta?.title ? `${to.meta.title} | ${baseTitle}` : baseTitle
+  document.title = formatPageTitle(to.meta?.title)
 })
 
 export default router

@@ -1,65 +1,64 @@
+import { institute } from '../config/institute.js'
 import { assetUrl } from '../utils/assets.js'
 
 export const learningSections = {
   home: {
     eyebrow: 'About us',
-    title: 'Learning with Love and Laughter',
-    text:
-      'Fifth saying upon divide divide rule for deep their female all hath brind Days and beast greater grass signs abundantly have greater also days years under brought moveth.',
+    title: 'Learning That Builds Real Skills',
+    text: `At ${institute.name}, we believe learning should be practical, supportive, and relevant. Our IT courses and Grade 8–12 tuition classes help students develop technical skills, academic strength, and confidence for the future.`,
     bullets: [
       {
         icon: 'ti-pencil-alt',
-        text: 'Him lights given i heaven second yielding seas gathered wear',
+        text: 'Hands-on IT training with real projects and practical exercises',
       },
       {
         icon: 'ti-ruler-pencil',
-        text: 'Fly female them whales fly them day deep given night.',
+        text: 'Personal attention and regular guidance for every student',
       },
     ],
     image: assetUrl('img/learning_img.png'),
-    imageAlt: 'Learning with love and laughter',
+    imageAlt: 'Learning that builds real skills',
     ctaLabel: 'Read More',
     ctaTo: '/about',
   },
   about: {
     eyebrow: 'About us',
-    title: 'Learning with Love and Laughter',
-    text:
-      'Fifth saying upon divide divide rule for deep their female all hath brind Days and beast greater grass signs abundantly have greater also days years under brought moveth.',
+    title: 'Learning That Builds Real Skills',
+    text: `At ${institute.name}, we believe learning should be practical, supportive, and relevant. Our IT courses and Grade 8–12 tuition classes help students develop technical skills, academic strength, and confidence for the future.`,
     bullets: [
       {
         icon: 'ti-pencil-alt',
-        text: 'Him lights given i heaven second yielding seas gathered wear',
+        text: 'Hands-on IT training with real projects and practical exercises',
       },
       {
         icon: 'ti-ruler-pencil',
-        text: 'Fly female them whales fly them day deep given night.',
+        text: 'Personal attention and regular guidance for every student',
       },
     ],
     image: assetUrl('img/learning_img.png'),
-    imageAlt: 'Learning with love and laughter',
+    imageAlt: 'Learning that builds real skills',
     ctaLabel: 'Read More',
     ctaTo: '/courses',
   },
   advance: {
     eyebrow: 'Advance feature',
-    title: 'Our Advance Educator Learning System',
+    title: 'A Smarter Way to Learn IT and Academics',
     text:
-      'Fifth saying upon divide divide rule for deep their female all hath brind mid Days and beast greater grass signs abundantly have greater also use over face earth days years under brought moveth she star',
+      'Our teaching combines classroom guidance with practical exercises and regular assessment, so students understand concepts clearly and apply them confidently.',
     cards: [
       {
         icon: 'ti-pencil-alt',
-        title: 'Learn Anywhere',
-        text: 'There earth face earth behold she star so made void two given and also our',
+        title: 'Learn by Doing',
+        text: 'Build confidence through live coding, design tasks, and real-world assignments that turn theory into practical skills.',
       },
       {
         icon: 'ti-stamp',
-        title: 'Expert Teacher',
-        text: 'There earth face earth behold she star so made void two given and also our',
+        title: 'Expert Mentorship',
+        text: 'Get clear explanations, personal feedback, and regular progress checks from experienced instructors.',
       },
     ],
     image: assetUrl('img/advance_feature_img.png'),
-    imageAlt: 'Advance educator learning system',
+    imageAlt: 'A smarter way to learn IT and academics',
     reverse: true,
     isAdvance: true,
   },

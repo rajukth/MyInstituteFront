@@ -12,6 +12,10 @@ npm run build    # production build -> frontend/dist
 npm run preview  # preview production build
 ```
 
+## Institute details
+
+Edit `src/config/institute.js` to change the institute name, short name/team name, tagline, description, address, phone, email, and map coordinates. These values are used across the header, footer, contact page, map, hero banner, page titles, and footer copyright.
+
 ## Environment variables
 
 Copy `.env.example` to `.env` if you want to override defaults:
@@ -24,7 +28,7 @@ Copy `.env.example` to `.env` if you want to override defaults:
 
 ### Contact page map
 
-The map is centred on `26.6567, 88.0007` (zoom 20).
+The map coordinates and zoom come from `src/config/institute.js`.
 
 - **No key (default):** the Contact page embeds a keyless Google Maps iframe (`output=embed`).
 - **With `VITE_GOOGLE_MAPS_API_KEY`:** the page loads the Maps JavaScript API and renders the map with the configured muted map style.

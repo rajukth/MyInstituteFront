@@ -11,6 +11,7 @@ import LoadingState from '../components/common/LoadingState.vue'
 import ErrorState from '../components/common/ErrorState.vue'
 import NotFoundState from '../components/common/NotFoundState.vue'
 import { useBlogsStore } from '../stores/blogs'
+import { formatPageTitle } from '../config/institute.js'
 
 const route = useRoute()
 const blogsStore = useBlogsStore()
@@ -40,12 +41,12 @@ async function load() {
   try {
     const post = await blogsStore.fetchBlog(slug)
     if (!isCurrentRoute()) return
-    document.title = `${post.title} | Etrain`
+    document.title = formatPageTitle(post.title)
   } catch (error) {
     if (!isCurrentRoute()) return
     if (error?.status === 404) {
       notFound.value = true
-      document.title = 'Blog Post Not Found | Etrain'
+      document.title = formatPageTitle('Blog Post Not Found')
     }
   }
 }

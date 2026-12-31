@@ -1,6 +1,8 @@
+import { institute } from '../config/institute.js'
+
 export const featureSection = {
-  title: 'Awesome Feature',
-  text: "Set have great you male grass yielding an yielding first their you're have called the abundantly fruit were man",
+  title: `Why Choose ${institute.name}`,
+  text: 'We combine practical IT training with school-level tuition to help students build confidence, digital skills, and strong academic foundations.',
   ctaLabel: 'Read More',
   ctaTo: '/about',
 }
@@ -8,18 +10,18 @@ export const featureSection = {
 export const features = [
   {
     icon: 'ti-layers',
-    title: 'Better Future',
-    text: 'Set have great you male grasses yielding yielding first their to called deep abundantly Set have great you male',
+    title: 'Career-Focused IT Courses',
+    text: 'Learn web development, graphic design, office applications, and computer fundamentals through practical, hands-on projects.',
   },
   {
     icon: 'ti-new-window',
-    title: 'Qualified Trainers',
-    text: 'Set have great you male grasses yielding yielding first their to called deep abundantly Set have great you male',
+    title: 'Expert & Supportive Teachers',
+    text: 'Our experienced instructors guide students with clear lessons, personal attention, and regular progress feedback.',
   },
   {
     icon: 'ti-light-bulb',
-    title: 'Job Opportunity',
-    text: 'Set have great you male grasses yielding yielding first their to called deep abundantly Set have great you male',
+    title: 'Tuition for Grade 8–12',
+    text: 'Small-batch tuition classes that strengthen concepts, improve exam results, and build study confidence.',
     iconClass: 'ti-light-bulb',
   },
 ]

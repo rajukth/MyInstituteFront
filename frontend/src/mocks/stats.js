@@ -1,8 +1,8 @@
 export const stats = [
-  { label: 'All Teachers', value: 1024 },
-  { label: 'All Students', value: 960 },
-  { label: 'Online Students', value: 1020 },
-  { label: 'Offline Students', value: 820 },
+  { label: 'Expert Teachers', value: 12 },
+  { label: 'IT Courses', value: 8 },
+  { label: 'Tuition Grades (8–12)', value: 5 },
+  { label: 'Hands-On Projects', value: 25 },
 ]
 
 export default stats

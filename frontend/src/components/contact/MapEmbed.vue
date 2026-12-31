@@ -1,7 +1,8 @@
 <script setup>
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
-const MAP_CENTER = { lat: 26.656652465478032, lng: 88.00068249755677 }
-const MAP_ZOOM = 20
+import { institute } from '../../config/institute.js'
+const MAP_CENTER = { lat: institute.location.lat, lng: institute.location.lng }
+const MAP_ZOOM = institute.location.zoom
 const CALLBACK_NAME = '__etrainGoogleMapsInit'
 const LOAD_TIMEOUT_MS = 15000
 
@@ -137,7 +138,7 @@ onBeforeUnmount(() => {
       v-else-if="!apiKey"
       :src="embedUrl"
       class="contact-map contact-map-embed"
-      title="Etrain location map"
+      :title="`${institute.name} location map`"
       loading="lazy"
       referrerpolicy="no-referrer-when-downgrade"
       allowfullscreen
